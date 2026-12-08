@@ -2,9 +2,7 @@
 
 A Python time-series analysis of Apple (AAPL) daily prices in 2023 and 2024. The project compares January-only forecasting baselines, explores trend and seasonality retrospectively, and tests a peer-stock adjustment on a 12-point monthly series.
 
-ITC 6002 Exploring and Analyzing Data group project, Deree – The American College of Greece, December 2025.
-
-The project team was Nikitas Valtadoros, David Frederick, and Dimitrios Bechrakis.
+Group project for ITC 6002 Exploring and Analyzing Data, December 2025.
 
 ## What we found
 
